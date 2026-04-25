@@ -1,0 +1,6 @@
+from typing import Protocol
+
+
+class HttpTransport(Protocol):
+    async def get(self, path: str, params: dict[str, str] | None = None) -> object: ...
+    async def put(self, path: str, json_body: dict[str, object]) -> object: ...
